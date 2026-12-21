@@ -1,0 +1,40 @@
+name = "NodalHeadroom"
+uuid = "4ad014c8-974a-418d-97e7-8468766344af"
+version = "0.1.0"
+authors = ["NLR-Sienna contributors"]
+
+[deps]
+PowerSimulations = "e690365d-45e2-57bb-ac84-44ba829e73c4"
+PowerNetworkMatrices = "bed98974-b02a-5e2f-9fe0-a103f5c450dd"
+JuMP = "4076af6c-e467-56ae-b986-b466b2749572"
+StorageSystemsSimulations = "e2f1a126-19d0-4674-9252-42b2384f8e3c"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+InfrastructureSystems = "2cd47ed4-ca9b-11e9-27f2-ab636a7671f1"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+TimeSeries = "9e3dc215-6440-5c97-bce1-76c03772f85e"
+MathOptInterface = "b8f27783-ece8-5eb3-8dc8-9495eed66fee"
+HydroPowerSimulations = "fc1677e0-6ad7-4515-bf3a-bd6bf20a0b1b"
+PowerSystems = "bcd98974-b02a-5e2f-9ee0-a103f5c450dd"
+
+[extras]
+HiGHS = "87dc4568-4c63-4d18-b0c0-bb2238e4078b"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+PowerSystemCaseBuilder = "f00506e0-b84f-492a-93c2-c0a9afc4364e"
+
+[compat]
+PowerSimulations = "0.37, 0.38"
+HiGHS = "1"
+PowerNetworkMatrices = "0.14 - 0.24"
+JuMP = "1"
+StorageSystemsSimulations = "0.19, 0.20"
+Dates = "1"
+julia = "^1.10"
+InfrastructureSystems = "3"
+DataFrames = "1"
+TimeSeries = "0.24, 0.25"
+MathOptInterface = "1"
+HydroPowerSimulations = "0.18, 0.19"
+PowerSystems = "5"
+
+[targets]
+test = ["HiGHS", "PowerSystemCaseBuilder", "Test"]
